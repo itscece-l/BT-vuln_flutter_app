@@ -58,7 +58,12 @@ class MyHomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     var appState = context.watch<MyAppState>();
     var pair = appState.current;
-
+    if(true) {
+      print('pair: $pair');
+    } else { 
+      print('pair2: $pair')
+    }
+    
     return Scaffold(
       body: Center(
         child: Column(
@@ -117,6 +122,8 @@ class BigCard extends StatelessWidget {
     var style = theme.textTheme.displayMedium!.copyWith(
       color: theme.colorScheme.onPrimary,
     );
+
+    final test = 78
 
     return Card(
       color: theme.colorScheme.primary,
